@@ -1,0 +1,333 @@
+{
+  "resturants": [
+    {
+      "name": "Besh Qozon",
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=500",
+      "description": "Besh ta qozond aosh qilamiz",
+      "location": "Toshkent, Uzbekiston",
+      "phone_number": "+998 93 217 29 12",
+      "menu": [
+        {
+          "name": "Toy oshi",
+          "price": "45.000",
+          "image": "https://images.unsplash.com/photo-1596797038530-2c107229654b?w=400"
+        },
+        {
+          "name": "Zigir oshi",
+          "price": "50.000",
+          "image": "https://images.unsplash.com/photo-1645177628172-a94c1f96e6db?w=400"
+        },
+        {
+          "name": "Choyxona palov",
+          "price": "74.000",
+          "image": "https://tse1.mm.bing.net/th/id/OIP.O6XsxhQiEPyg0NVRjQf6bwHaFj?rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "name": "Qazilik Palov",
+          "price": "54.000",
+          "image": "https://i.ytimg.com/vi/YEfvLokK3YU/maxresdefault.jpg"
+        },
+        {
+          "name": "Achiq Osh",
+          "price": "62.000",
+          "image": "https://i.ytimg.com/vi/8ZTRzpC3Jzc/maxresdefault.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Fayz",
+      "rating": 4.5,
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=500",
+      "description": "Osh yegan kishining manzili",
+      "location": "Toshkent, Uzbekiston",
+      "phone_number": "+998 93 222 12 12",
+      "menu": [
+        {
+          "name": "Shashlik oshi",
+          "price": "12.000",
+          "image": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=400"
+        },
+        {
+          "name": "Mastava",
+          "price": "20.000",
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400"
+        },
+        {
+          "name": "Shorva",
+          "price": "35.000",
+          "image": "https://tse4.mm.bing.net/th/id/OIP.RWMj4qKBLuW0AFA9wVun5wHaFo?rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "name": "Bishteks",
+          "price": "45.000",
+          "image": "https://tse4.mm.bing.net/th/id/OIP.EwgQxyzvO_Dt_jJitZycjAHaEK?rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "name": "Steak",
+          "price": "145.000",
+          "image": "https://th.bing.com/th/id/R.b8b03472fb58cc8ac274f5581a6ec4f9?rik=6RKczsb8q6jjWQ&pid=ImgRaw&r=0"
+        },
+        {
+          "name": "Sushi",
+          "price": "52.000",
+          "image": "https://tse1.explicit.bing.net/th/id/OIP.iKknrvDGBL6xd-vkTzcHpQHaE6?rs=1&pid=ImgDetMain&o=7&rm=3"
+        }
+      ]
+    },
+    {
+      "name": "Osh Markazi",
+      "rating": 4.8,
+      "image": "https://images.unsplash.com/photo-1552566626-52f8b828add9?w=500",
+      "description": "Eng mazali milliy taomlar",
+      "location": "Samarqand, Uzbekiston",
+      "phone_number": "+998 66 234 56 78",
+      "menu": [
+        {
+          "name": "Samarqand oshi",
+          "price": "35.000",
+          "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=400"
+        },
+        {
+          "name": "Dimlama",
+          "price": "40.000",
+          "image": "https://images.unsplash.com/photo-1574484284002-952d92456975?w=400"
+        },
+        {
+          "name": "T'oy Oshi ",
+          "price": "170.000",
+          "image": "https://tse2.mm.bing.net/th/id/OIP.FzzD39lZlqnShj6oO2JOQgHaFc?rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "name": "Achu Osh",
+          "price": "63.000",
+          "image": "https://adrastravel.com/wp-content/uploads/2021/12/plov-na-lyagane.jpg"
+        },
+        {
+          "name": "Osh + Salat",
+          "price": "65.000 ",
+          "image": "https://i.ytimg.com/vi/S1uU9dEIwto/maxresdefault.jpg"
+        },
+        {
+          "name": "Salat + Osh",
+          "price": "60.000",
+          "image": "https://tse1.explicit.bing.net/th/id/OIP.Dv3BHWJO4ZMq3vQ1JP-whgHaE7?rs=1&pid=ImgDetMain&o=7&rm=3"
+        }
+      ]
+    },
+    {
+      "name": "Choyhona",
+      "rating": 4.2,
+      "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=500","description": "O'zbek milliy taomlari va issiq choy",
+      "location": "Buxoro, Uzbekiston",
+      "phone_number": "+998 65 123 45 67",
+      "menu": [
+        {
+          "name": "Norin",
+          "price": "25.000",
+          "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=400"
+        },
+        {
+          "name": "Shurva",
+          "price": "18.000",
+          "image": "https://images.unsplash.com/photo-1547592180-85f173990554?w=400"
+        },
+        {
+          "name": "Chuchvara",
+          "price": "36.000",
+          "image": "https://tse1.explicit.bing.net/th/id/OIP.glwc873VA0Zigmi610CSKQHaE8?rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "name": "Mastava",
+          "price": "52.000",
+          "image": "https://tse1.mm.bing.net/th/id/OIP.hAfFngPqzWYa1i-bAcY1uAHaFV?rs=1&pid=ImgDetMain&o=7&rm=3"
+        },
+        {
+          "name": "Norin",
+          "price": "43.000",
+          "image": "https://th.bing.com/th/id/R.5c38eb09f76b55014aeb7177188fbe2c?rik=l9Yxzb1pXhDETw&riu=http%3a%2f%2farbuz.com%2fwp-content%2fuploads%2f2010%2f01%2f20091228-Cooking-1682-Edit.jpg&ehk=woyDannE1dHzfZXPjpgaWrFHWww9nDbCDvTw5LLnW%2fI%3d&risl=&pid=ImgRaw&r=0"
+        },
+        {
+          "name": "Osh",
+          "price": "65.000",
+          "image": "https://th.bing.com/th/id/OIP.LkzG7kDOdL1Wz6KgwyS5igHaFj?&rs=1&pid=ImgDetMain&o=7&rm=3"
+        }
+      ]
+    },
+    {
+      "name": "Milliy Taomlar",
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=500",
+      "description": "Har xil milliy taomlar assortimenti",
+      "location": "Andijon, Uzbekiston",
+      "phone_number": "+998 74 345 67 89",
+      "menu": [
+        {
+          "name": "Kovurma oshi",
+          "price": "38.000",
+          "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400"
+        },
+        {
+          "name": "Qovurma lag'mon",
+          "price": "28.000",
+          "image": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=400"
+        }
+      ]
+    },
+    {
+      "name": "Saroy",
+      "rating": 4.9,
+      "image": "https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?w=500",
+      "description": "Premium o'zbek oshxonasi",
+      "location": "Toshkent, Chilonzor",
+      "phone_number": "+998 91 456 78 90",
+      "menu": [
+        {
+          "name": "Devzira oshi",
+          "price": "55.000",
+          "image": "https://images.unsplash.com/photo-1596797038530-2c107229654b?w=400"
+        },
+        {
+          "name": "Qazi-karta",
+          "price": "65.000",
+          "image": "https://images.unsplash.com/photo-1544025162-d76694265947?w=400"
+        }
+      ]
+    },
+    {
+      "name": "Osh Malikasi",
+      "rating": 4.3,
+      "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=500",
+      "description": "Ayollar tayyorlagan mazali oshlar",
+      "location": "Farg'ona, Uzbekiston",
+      "phone_number": "+998 73 567 89 01",
+      "menu": [
+        {
+          "name": "Farg'ona oshi",
+          "price": "32.000",
+          "image": "https://images.unsplash.com/photo-1516714435131-44d6b64dc6a2?w=400"
+        },
+        {
+          "name": "Qaynatma",
+          "price": "22.000",
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400"
+        },
+         {
+          "name": "Qaynatma Shorva",
+          "price": "35.000",
+          "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?w=400"
+        },
+         {
+          "name": "Kovatak Osh",
+          "price": "52.000",
+          "image": ""
+        },
+         {
+          "name": "Osh",
+          "price": "23.000",
+          "image": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/18/2a/05/de/plov-journey.jpg?w=1200&h=900&s=1"
+        }
+      ]
+    },
+    {
+      "name": "Qo'qon Oshi",
+      "rating": 4.7,
+      "image": "https://images.unsplash.com/photo-1559339352-11d035aa65de?w=500",
+      "description": "Qo'qon uslubida tayyorlangan oshlar",
+      "location": "Qo'qon, Uzbekiston",
+      "phone_number": "+998 73 678 90 12",
+      "menu": [
+        {
+          "name": "Qo'qon oshi",
+          "price": "42.000",
+          "image": "https://images.unsplash.com/photo-1596797038530-2c107229654b?w=400"
+        },
+        {
+          "name": "Lag'mon",
+          "price": "26.000",
+          "image": "https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=400"
+        }
+      ]
+    },
+    {
+      "name": "Xorazm Taom",
+      "rating": 4.4,
+      "image": "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=500",
+      "description": "Xorazm mintaqasining o'ziga xos taomlari",
+      "location": "Urganch, Uzbekiston",
+      "phone_number": "+998 62 789 01 23",
+      "menu": [
+        {
+          "name": "Tukhum barak",
+          "price": "30.000",
+          "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=400"
+        },
+        {
+          "name": "Shivit oshi",
+          "price": "24.000",
+          "image": "https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?w=400"
+        }
+      ]
+    },
+    {
+      "name": "Milliy Dastarxon",
+      "rating": 4.6,
+      "image": "https://images.unsplash.com/photo-1590846406792-0adc7f938f1d?w=500",
+      "description": "Milliy taomlar va mehmondo'stlik",
+      "location": "Namangan, Uzbekiston",
+      "phone_number": "+998 69 890 12 34",
+      "menu": [
+        {
+          "name": "Chuchvara",
+          "price": "15.000",
+          "image": "https://images.unsplash.com/photo-1496116218417-1a781b1c416c?w=400"
+        },
+        {
+          "name": "Manti",
+          "price": "18.000",
+          "image": "https://images.unsplash.com/photo-1534939561126-855b8675edd7?w=400"
+        }
+      ]
+    },
+    {
+      "name": "Afsona",
+      "rating": 4.5,
+      "image": "https://avatars.mds.yandex.net/i?id=fed2f4dbeff2cc06ccf707fa091202ca241f0005-12421877-images-thumbs&n=13",
+      "description": "Afsonaviy oqatlarimiz mavjud :) ",
+      "location": "Toshkent, Uzbekiston",
+      "phone_number": "+998 93 217 29 12",
+      "menu": [
+        {
+          "name": "Norin",
+          "price": "84.000",
+          "image": "https://avatars.mds.yandex.net/i?id=7ca33f48142a84f21c5bdcfcb525dbd490ab5751-5233397-images-thumbs&n=13"
+        },
+        {
+          "name": "Shorva",
+          "price": "25.000",
+          "image": "https://avatars.mds.yandex.net/get-entity_search/1337931/1218652121/S600xU_2x"
+        }
+      ]
+    },
+    {
+      "name": "Axmad Joja",
+      "rating": 4.5,
+      "image": "https://avatars.mds.yandex.net/i?id=abfc43395dfd07ca21e7fb1104b6b4e3955a5e3e-5304992-images-thumbs&n=13",
+      "description": "Axmad bobo oz qolari bilan Joja tayorlaydilar",
+      "location": "Toshkent, Uzbekiston",
+      "phone_number": "+998 93 217 29 12",
+      "menu": [
+        {
+          "name": "Tabaka",
+          "price": "69.000",
+          "image": "https://avatars.mds.yandex.net/i?id=3bfce5b69bee61495e47a9bd77593f44f36a685c-9149794-images-thumbs&n=13"
+        },
+        {
+          "name": "Sezer",
+          "price": "25.000",
+          "image": "https://avatars.mds.yandex.net/i?id=1c80098a71e77919c2337daea2aa45d403d67fe4-8235455-images-thumbs&n=13"
+        }
+      ]
+    }
+  ]
+}

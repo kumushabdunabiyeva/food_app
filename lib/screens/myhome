@@ -1,0 +1,199 @@
+import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
+
+class HomeScreen extends StatelessWidget {
+  const HomeScreen({super.key});
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        centerTitle: false,
+        title: Column(
+          children: [
+            Text(
+              'Deliver to:',
+              style: GoogleFonts.poppins(
+                color: Color.fromARGB(255, 11, 11, 11),
+                fontSize: 20,
+                fontWeight: FontWeight.w500,
+              ),
+            ),
+            Row(
+              children: [
+                Text(
+                  '08776 Serenity Ports, New York',
+                  style: GoogleFonts.poppins(
+                    color: Color.fromARGB(255, 11, 11, 11),
+                    fontSize: 20,
+                    fontWeight: FontWeight.w500,
+                  ),
+                ),
+                Image.asset('assets/images/Bottom.png'),
+              ],
+            ),
+          ],
+        ),
+        actions: [Image.asset('assets/images/actions.png')],
+        
+      ),
+      body: SingleChildScrollView(
+        child: Column(
+          children: [
+            SizedBox(height: 24),
+            TextField(
+              decoration: InputDecoration(hintText: 'What do you want to eat?'),
+            ),
+            SizedBox(height: 24),
+            Container(
+              width: 380,
+              height: 150,
+              decoration: BoxDecoration(
+                color: Colors.amber,
+                borderRadius: BorderRadius.circular(16),
+              ),
+              child: Image.asset(
+                'assets/images/com.png',
+                width: double.infinity,
+                height: double.infinity,
+                fit: BoxFit.cover,
+              ),
+            ),
+            SizedBox(height: 24),
+            Text(
+              'Today New Arivable',
+              style: GoogleFonts.poppins(
+                color: Color(0XFF000000),
+                fontSize: 16,
+                fontWeight: FontWeight.w500,
+              ),
+            ),
+            Text(
+              'Best of the today food list update',
+              style: GoogleFonts.poppins(
+                color: Color(0XFF6B7280),
+                fontSize: 12,
+                fontWeight: FontWeight.w400,
+              ),
+            ),
+            SizedBox(
+              height: 150,
+              child: ListView.builder(
+                shrinkWrap: true,
+                itemCount: 8,
+                scrollDirection: Axis.horizontal,
+                itemBuilder: (context, index) {
+                  return Card(
+                    child: Column(
+                      children: [
+                        Image.network('', width: double.infinity, height: 150),
+                        Text('Chiken AxmadJoja'),
+                        Text('4.7'),
+                        Text('Joja'),
+                      ],
+                    ),
+                  );
+                },
+              ),
+            ),
+            SizedBox(height: 24),
+            Row(
+              children: [
+                Text('Boking Restaraunt'),
+                SizedBox(width: 262),
+                Text('See all'),
+                Icon(Icons.chevron_right),
+                SizedBox(width: 24),
+              ],
+            ),
+            SizedBox(height: 24),
+            Container(
+              width: double.infinity,
+              height: 100,
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(18),
+              ),
+              child: ListTile(
+                leading: Image.network(
+                  'https://media.istockphoto.com/id/2177786911/photo/grilled-chicken-on-white-background.webp?a=1&b=1&s=612x612&w=0&k=20&c=3G3fb0MpF0STXdCRfdBSTOYToaQ77k6NsXxy5xojfck=',
+                ),
+                title: Text(
+                  'Ambrosia Hotel & Restaunt',
+                  style: TextStyle(fontSize: 16),
+                ),
+                subtitle: Column(
+                  children: [
+                    SizedBox(
+                      width: 20,
+                      child: Row(
+                        children: [
+                          Image.asset(
+                            'assets/images/location.png',
+                            width: 14,
+                            height: 14,
+                          ),
+                          Text('Ambrosia Hotel & Restaunt'),
+                        ],
+                      ),
+                    ),
+                    SizedBox(
+                      width: 13,
+                      child: Row(
+                        children: [
+                          Icon(Icons.star, color: Colors.amber),
+                          Text('4.7'),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+            SizedBox(height: 20),
+            Container(
+              width: double.infinity,
+              height: 100,
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(18),
+              ),
+              child: ListTile(
+                leading: Image.network(
+                  'https://media.istockphoto.com/id/2177786911/photo/grilled-chicken-on-white-background.webp?a=1&b=1&s=612x612&w=0&k=20&c=3G3fb0MpF0STXdCRfdBSTOYToaQ77k6NsXxy5xojfck=',
+                ),
+                title: Text(
+                  'Ambrosia Hotel & Restaunt',
+                  style: TextStyle(fontSize: 16),
+                ),
+                subtitle: Column(
+                  children: [
+                    SizedBox(
+                      width: 20,
+                      child: Row(
+                        children: [
+                          Image.asset(
+                            'assets/images/location.png',
+                            width: 14,
+                            height: 14,
+                          ),
+                          Text('Ambrosia Hotel & Restaunt'),
+                        ],
+                      ),
+                    ),
+                    SizedBox(
+                      width: 13,
+                      child: Row(
+                        children: [
+                          Icon(Icons.star, color: Colors.amber),
+                          Text('4.7'),
+                        ],
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
